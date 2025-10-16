@@ -1,0 +1,3 @@
+# Ignore the metadata.csv folder and its contents
+metadata.csv/
+# Ignore the node_modules folder and its contents
