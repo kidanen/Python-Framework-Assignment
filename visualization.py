@@ -25,5 +25,5 @@ all_titles = "Example title one Example title two Example title three"
 
 wordcloud = WordCloud(width=800, height=400, background_color='white').generate(all_titles)
 plt.imshow(wordcloud, interpolation='bilinear')
-plt.axis('off')
+plt.axis('off') 
 plt.show()
